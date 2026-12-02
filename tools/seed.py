@@ -663,8 +663,8 @@ B('h1in', D[0], 'hotel', 'Check in: {hotel}', '02:00', sort='26:00', note="booke
 B('d2van', D[2], 'car', 'Van to the Panda Base', '07:30', key='panda', note='about 30 min from the centre · be there at opening')
 B('h1out', D[3], 'hotel', 'Check out of {hotel}', '08:30', note="the second Chengdu stay is the St. Regis: take the big bags to Xi'an, or ask the JW to hold them until 19 Dec")
 B('cdvan', D[3], 'car', 'Vans to Chengdu East station', '08:45', key='cdeast', note='30–35 min on a weekday morning · 10 people with a pram and bags need 45–60 min for real-name gates and security')
-B('g1', D[3], 'train', "G-train G3880 Chengdu East → Xi'an North", '10:32', key='cdeast', tentative=True, **{'from': 'Chengdu East 成都东', 'to': "Xi'an North 西安北"},
-  note='G3880 10:32 → 14:21 (G1574 does not run on 16 Dec; backup G970 10:56 → 14:46) · trains after 11:25 land too late for a rest before the pagoda · no morning train goes to the nearer Xi\'an East, so Xi\'an North it is · not booked · on sale since Wed 2 Dec · First class (business is almost sold out) · under-6s ride free without a seat')
+B('g1', D[3], 'train', "G-train G3880 Chengdu East → Xi'an North", '10:32', key='cdeast', **{'from': 'Chengdu East 成都东', 'to': "Xi'an North 西安北"},
+  note='G3880 10:32 → 14:21 (3h49) · booked 2 Dec, all 10 on passport names · First class, gate A13 · under-6s ride free without a seat · trains after 11:25 land too late for a rest before the pagoda · no morning train goes to the nearer Xi\'an East, so Xi\'an North it is')
 B('x1', D[3], 'car', "Vans to the Xi'an hotel", '14:45', key='xianN', note='about 40 min to the W in Qujiang')
 B('h2in', D[3], 'hotel', 'Check in: {hotel}', '15:30', note='a real rest before the pagoda at 17:15')
 B('d4van', D[4], 'car', 'Private van for the Terracotta day', '07:45', tentative=True, note='about 1h each way from the W in Qujiang · keep the van all day')
@@ -685,7 +685,7 @@ prep = [
  ['Now', 'Set up Alipay (and/or WeChat Pay) with a Malaysian card and get China eSIMs. Install 高德 Amap, Didi and Trip.com.'],
  ['Nov', "Whichever Xi'an show wins the vote, settle it now: 长恨歌 only announces a December season in November (assume no); 驼铃传奇 takes an annual maintenance break that fell on 2–20 Dec in 2024, so check its December dates; 复活的军团 is real-name with max 6 per order, so 10 people need two orders; 赳赳大秦 refuses under-5s and is real-name (passports)."],
  ['Tue 1 Dec', 'Panda Base tickets + shuttle bus for Tue 15 Dec (14 days ahead).'],
- ['Wed 2 Dec', "Train tickets to Xi'an for Wed 16 Dec (rail sales open 15 days ahead, counting the travel day)."],
+ ['Wed 2 Dec', "Train tickets to Xi'an for Wed 16 Dec — booked: G3880 Chengdu East 10:32 → Xi'an North 14:21, all 10 on passport names."],
  ['Sat 5 Dec', "Train back Xi'an → Chengdu for Sat 19 Dec."],
  ['Sun 6 Dec', 'Leshan trains, there and back, for Sun 20 Dec, if Leshan wins the vote.'],
  ['By 6 Dec', "Book vans (airport cars both ways are booked): Wed 16 hotel → Chengdu East 08:45 and Xi'an North → hotel 14:45; the Terracotta day van Thu 17; Sat 19 hotel → Xi'an North 12:15 and Chengdu East → hotel 17:48; a spare van Wed evening for the grandparents and baby."],
