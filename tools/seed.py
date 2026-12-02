@@ -663,8 +663,8 @@ B('h1in', D[0], 'hotel', 'Check in: {hotel}', '02:00', sort='26:00', note="booke
 B('d2van', D[2], 'car', 'Van to the Panda Base', '07:30', key='panda', note='about 30 min from the centre · be there at opening')
 B('h1out', D[3], 'hotel', 'Check out of {hotel}', '08:30', note="the second Chengdu stay is the St. Regis: take the big bags to Xi'an, or ask the JW to hold them until 19 Dec")
 B('cdvan', D[3], 'car', 'Vans to Chengdu East station', '08:45', key='cdeast', note='30–35 min on a weekday morning · 10 people with a pram and bags need 45–60 min for real-name gates and security')
-B('g1', D[3], 'train', "G-train G1574 Chengdu East → Xi'an North", '10:33', key='cdeast', tentative=True, **{'from': 'Chengdu East 成都东', 'to': "Xi'an North 西安北"},
-  note='G1574 10:33 → 14:21 (or G3880 10:32) · daytime trains take 3h50–4h20, the 11:30 lands too late for the pagoda · not booked · tickets open Wed 2 Dec (15 days ahead, counting the travel day) · First or Business class for the grandparents · under-6s ride free without a seat')
+B('g1', D[3], 'train', "G-train G3880 Chengdu East → Xi'an North", '10:32', key='cdeast', tentative=True, **{'from': 'Chengdu East 成都东', 'to': "Xi'an North 西安北"},
+  note='G3880 10:32 → 14:21 (G1574 does not run on 16 Dec; backup G970 10:56 → 14:46) · trains after 11:25 land too late for a rest before the pagoda · no morning train goes to the nearer Xi\'an East, so Xi\'an North it is · not booked · on sale since Wed 2 Dec · First class (business is almost sold out) · under-6s ride free without a seat')
 B('x1', D[3], 'car', "Vans to the Xi'an hotel", '14:45', key='xianN', note='about 40 min to the W in Qujiang')
 B('h2in', D[3], 'hotel', 'Check in: {hotel}', '15:30', note='a real rest before the pagoda at 17:15')
 B('d4van', D[4], 'car', 'Private van for the Terracotta day', '07:45', tentative=True, note='about 1h each way from the W in Qujiang · keep the van all day')
