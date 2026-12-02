@@ -838,10 +838,12 @@ bookings['items'] = {
  'seed:g1': {'icon': '🚄', 'label': 'Train tickets booked', 'color': 'train',
    'title': "G3880 · Wed 16 Dec · First class, all in coach 1",
    'route': "成都东 Chengdu East 10:32 → 西安北 Xi'an North 14:21 (3h49)",
-   'lines': ['Ticket gate A13 at Chengdu East (check the board on the day)',
+   'lines': ['Seats: coach 01, rows 6–9 (A/F window, C/D aisle)', 'Ticket gate A13 at Chengdu East (check the board on the day)',
              'Booked on 12306, 2 Dec · bring every passport: tickets are on passport names'],
-   'names': ['TZE HAW LO', 'KIEN HAW LO', 'KHAN HAW LO', 'WAI SHING LIM', 'MIOW CHONG CHIA', 'KEE LENG LO',
-             'KOO POOI LENG', 'LO CHI…', 'LO ZIQI (child)', 'YIJIE LO (child)'],
+   'names': ['06D · LO ZIQI (child)',
+             '07A · KOO POOI LENG', '07C · WAI SHING LIM', '07D · LO CHI…', '07F · KEE LENG LO',
+             '08A · KHAN HAW LO', '08C · KIEN HAW LO', '08D · YIJIE LO (child)', '08F · TZE HAW LO',
+             '09D · MIOW CHONG CHIA'],
    'note': 'The baby rides free on a lap, no seat booked'},
 }
 FLIGHTS = {   # Malaysia Airlines (booked 27 May 2026; no schedule change found, checked 28 Nov)
