@@ -831,6 +831,19 @@ bookings['cars'] = {   # 飞猪 Fliggy 行程 screenshots from Tze, 28 Nov 19:47
    'cars': ['Car 1 · 川AAR6664 · black Voyah Dreamer 岚图梦想家', 'Car 2 · 川ABT0776 · black Voyah Dreamer 岚图梦想家'],
    'note': '7-seat MPVs (经济7座) · the driver contact shows in Fliggy on the day'},
 }
+# Every booking posted in the family group gets a fold-out here (Tze, 2 Dec 2026), keyed by the block id
+# ('seed:<B id>') or the itinerary item id. PUBLIC page: names, train/flight numbers, times, coach only.
+# Never prices, order / confirmation numbers, seat numbers or payment details.
+bookings['items'] = {
+ 'seed:g1': {'icon': '🚄', 'label': 'Train tickets booked', 'color': 'train',
+   'title': "G3880 · Wed 16 Dec · First class, all in coach 1",
+   'route': "成都东 Chengdu East 10:32 → 西安北 Xi'an North 14:21 (3h49)",
+   'lines': ['Ticket gate A13 at Chengdu East (check the board on the day)',
+             'Booked on 12306, 2 Dec · bring every passport: tickets are on passport names'],
+   'names': ['TZE HAW LO', 'KIEN HAW LO', 'KHAN HAW LO', 'WAI SHING LIM', 'MIOW CHONG CHIA', 'KEE LENG LO',
+             'KOO POOI LENG', 'LO CHI…', 'LO ZIQI (child)', 'YIJIE LO (child)'],
+   'note': 'The baby rides free on a lap, no seat booked'},
+}
 FLIGHTS = {   # Malaysia Airlines (booked 27 May 2026; no schedule change found, checked 28 Nov)
  'segments': [
    {'no': 'MH526', 'date': 'Sun 13 Dec', 'route': 'Kuala Lumpur T1 → Chengdu Tianfu T1', 'times': 'dep 19:25 → arr 00:15 Mon 14 Dec'},

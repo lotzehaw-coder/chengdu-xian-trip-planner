@@ -773,7 +773,7 @@ function itemStop(i, isNext){
       <div class="name" style="display:flex;gap:8px;align-items:flex-start"><span style="flex:1">${esc(i.name)}</span>${!['Travel','Rest'].includes(i.category)?`<button type="button" class="info-b" data-det="idea|${esc(i.id)}" aria-label="More about this place">i</button>`:''}</div>${i.info?`<div class="info">${esc(i.info)}</div>`:''}${notes?`<div class="sub" style="margin-top:3px">${notes}</div>`:''}
     </div>${imgTag(i.img,'thumb',i.name)}</div>
     ${car(i.gallery&&i.gallery.length?i.gallery:[i.img],'big',i.name)}
-    ${i.book?`<div class="bookbox">🎟 ${esc(i.book)}</div>`:''}
+    ${i.book?`<div class="bookbox">🎟 ${esc(i.book)}</div>`:''}${itemBooking(i.id)}
     <div class="acts">
       ${mapBtn({q:i.mapq,en:i.mapen,label:i.name,city:(i.mapcity&&i.mapcity!=='Travel')?i.mapcity:(i.city==='Travel'?HOME:i.city),lat:i.lat,lng:i.lng})}
       <button class="heart" data-act="heart" aria-pressed="${mine?'true':'false'}">❤ ${hs.length||''}</button>
@@ -980,7 +980,19 @@ function carCard(id){
   return `<div class="bk" style="--ci:var(--c-car)"><div class="sub"><b>${esc(c.title)}</b><br>${esc(c.route)}</div>
     <div class="names" style="flex-direction:column;align-items:flex-start">${c.cars.map(x=>`<span>🚐 ${esc(x)}</span>`).join('')}</div>${c.note?`<div class="sub" style="margin:6px 0 0">${esc(c.note)}</div>`:''}</div>`;
 }
+function itemCard(k){
+  const c=(BK.items||{})[k]; if (!c) return '';
+  return `<div class="bk" style="--ci:var(--c-${c.color||'train'})"><div class="sub"><b>${esc(c.title)}</b>${c.route?`<br>${esc(c.route)}`:''}</div>
+    ${(c.lines||[]).map(x=>`<div class="sub" style="margin:2px 0">${esc(x)}</div>`).join('')}
+    ${(c.names||[]).length?`<div class="names">${c.names.map(n=>`<span>${esc(n)}</span>`).join('')}</div>`:''}${c.note?`<div class="sub" style="margin:6px 0 0">${esc(c.note)}</div>`:''}</div>`;
+}
+function itemBooking(k){
+  const c=(BK.items||{})[k]; if (!c) return '';
+  const n=(c.names||[]).length;
+  return `<details class="bkd"><summary>${esc((c.icon||'🎟')+' '+(c.label||'Booked'))}${n?` (${n})`:''}</summary>${itemCard(k)}</details>`;
+}
 function blockBooking(b){
+  if ((BK.items||{})[b.id]) return itemBooking(b.id);
   let inner='', label='';
   if (b.type==='flight' && BK.flights && BK.flights.segments.some(g=>g.no===b.number)){ inner=`<div class="bk" style="--ci:var(--c-flight)"><div class="names" style="margin-top:0">${(BK.flights.names||[]).map(n=>`<span>${esc(n)}</span>`).join('')}</div></div>`; label=`👥 Passengers (${(BK.flights.names||[]).length})`; }
   else if (b.type==='car' && (BK.cars||{})[b.id]){ inner=carCard(b.id); label=`🚐 Cars booked (${BK.cars[b.id].cars.length})`; }
@@ -988,7 +1000,7 @@ function blockBooking(b){
   return inner ? `<details class="bkd"><summary>${esc(label)}</summary>${inner}</details>` : '';
 }
 function renderHotels(){
-  renderNightBar(); $('#flightCard').innerHTML = (BK.flights ? `<h3 style="margin:4px 0">✈ Flights</h3>${flightCard('')}` : '') + (BK.cars ? `<h3 style="margin:4px 0">🚐 Airport cars</h3>${Object.keys(BK.cars).map(carCard).join('')}` : ''); if (BK.title) $('#hotelsH').textContent = BK.title;
+  renderNightBar(); $('#flightCard').innerHTML = (BK.flights ? `<h3 style="margin:4px 0">✈ Flights</h3>${flightCard('')}` : '') + (BK.cars ? `<h3 style="margin:4px 0">🚐 Airport cars</h3>${Object.keys(BK.cars).map(carCard).join('')}` : '') + (BK.items && Object.keys(BK.items).length ? `<h3 style="margin:4px 0">🎟 Trains, tickets & other bookings</h3>${Object.keys(BK.items).map(itemCard).join('')}` : ''); if (BK.title) $('#hotelsH').textContent = BK.title;
   $('#hotelsIntro').textContent = TRIP.hotelsIntro || 'Vote for a hotel for each stay.'; $('#hotelsTip').textContent = TRIP.hotelsTip || ''; $('#hotelsTip').hidden = !TRIP.hotelsTip;
   $('#hotelList').innerHTML = Object.entries(SEED.hotels).map(([key, st])=>{
     const city = st.city || key; const did = st.dec || hotelDec(city); const t=tally(did); const max=Math.max(0,...Object.values(t).map(v=>v.length)); const mine=(myBallot()||{picks:{}}).picks[did];
