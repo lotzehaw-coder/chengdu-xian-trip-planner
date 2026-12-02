@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:42+08:00",
+ "updated": "2026-12-02T15:12+08:00",
  "count": 7,
  "ballots": {
   "Chia Wei": {
@@ -141,10 +141,11 @@
     "d-d7": "xiling",
     "h-chengdu": "jw",
     "h-chengdu2": "stregis",
-    "h-xian": "wxian"
+    "h-xian": "wxian",
+    "d-cdbanquet": "shuyanfu"
    },
    "hearts": [],
-   "t": 1795825410846
+   "t": 1796194080526
   }
  }
 }
