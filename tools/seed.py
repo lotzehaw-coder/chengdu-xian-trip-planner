@@ -367,19 +367,8 @@ MEAL('m-d2lunch', D[2], '12:15', '13:15', 'Tuesday lunch', 'After the pandas, on
      "A Hong Kong cha chaan teng in the MixC mall, 25–30 min from the Panda Base toward the centre: 烧腊双拼 roast meats, 干炒牛河 beef ho fun, 例汤 and congee, 菠萝油 pineapple bun, 蒸凤爪 steamed chicken feet. Nothing spicy.",
      ('stroller', 'easy', 'indoor'), ['img/g/food-beefhofun-1.jpg', 'img/g/food-pineapplebun-1.jpg'], '11:00–21:30', 'About ¥48–88 per person', '成华区双庆路8号 万象城二期 D馆 4F',
      kids='Familiar Cantonese food', elderly='Mall lift', book='No private room: ask them to join tables. 028-62310517.', watch='成都 港久茶餐厅 万象城', en='Gangjiu Cha Chaan Teng MixC Chengdu', pp='¥48–88'))
-MEAL('m-d2din', D[2], '19:00', '20:30', 'Tuesday dinner', 'After the afternoon out:',
-  MO('hdl', 'hdl-d2', 'Dinner — Haidilao hot pot 海底捞 (Qunguang Plaza)', 'Haidilao (tomato / mushroom broth)', 'Hot pot without the heat, 1 km from Taikoo Li. Great with kids.',
-     "Hot pot without the heat: pick 番茄 tomato or 菌汤 mushroom broth. Known for looking after families (baby chairs, the noodle-pulling show). About 1 km from Taikoo Li on Chunxi Road.",
-     ('easy', 'indoor'), ['img/g/food-tomatohotpot-1.jpg', 'img/g/food-haidilao-1.jpg'], '11:00–03:00', 'Roughly ¥90–110 per person', '锦江区春熙路南段8号 群光广场 9F',
-     kids='Baby chairs (usual at Haidilao; confirm for this branch)', elderly='Mall lift', book='Book in the Haidilao app or on 028-65000088.', watch='成都 海底捞 群光广场', pp='¥90–110'),
-  MO('ls', 'ls-d2', 'Dinner — Loushang Cantonese dai pai dong 楼上大排档 (Taikoo Li)', 'Loushang (Cantonese)', 'Cantonese roast meats and claypots, 10 min from Taikoo Li. Mostly mild.',
-     "A Cantonese 大排档 near Taikoo Li: 明炉烧鹅 roast goose, 苦瓜排骨汤 bitter-melon pork-rib soup, 干炒牛河 beef ho fun, seafood congee. Mostly mild — avoid the 辣啫 chilli claypots. Open very late.",
-     ('easy', 'indoor', 'book'), ['img/g/food-roastgoose-1.jpg', 'img/g/food-roastgoose-2.jpg'], '11:30–14:30, 17:00–03:00', 'About ¥101 per person', '锦江区下东大街段169号 晶融汇二期 2F',
-     kids='Roast meats and congee', elderly='Mall building, lift', book='Call 19113239505.' + CONFIRM, watch='成都 楼上大排档 太古里', en='Loushang Dai Pai Dong Chengdu', pp='¥101'),
-  MO('sdx', 'sdx-d2', 'Dinner — Shudaxia hot pot 蜀大侠 (Chunxi Road)', 'Shudaxia hot pot, split pot', 'Big-name Chengdu hot pot with private rooms. Split pot with a mushroom side.',
-     "A big-name Chengdu hot pot chain at the south end of Chunxi Road, over two floors with private rooms and tables for 8–10. Order a 鸳鸯锅 split pot with the 菌汤 mushroom side for the kids and elderly (confirm this branch offers it): 虾滑 shrimp paste, 酥肉 crispy pork, 肥牛 beef, 红糖糍粑 brown-sugar rice cakes.",
-     ('spicy', 'indoor', 'book'), ['img/hotpot.jpg', 'img/g/hotpot-1.jpg'], '11:00–01:00', 'About ¥90 per person', '锦江区上东大街6号 春南商场 2F',
-     kids='Keep them on the mushroom side; high chairs', elderly='2nd floor; ask for the lift', book='Book a room: 028-87666679 (confirm the room and any minimum spend).', watch='成都 蜀大侠火锅 春熙店', en='Shudaxia Hot Pot Chunxi', pp='¥90'))
+# Tue 15 Dec dinner = the booked 锦宫礼宴 dinner-show (Tze booked it on Trip.com, 3 Dec), so the m-d2din meal vote is retired.
+
 # --- Xi'an, Wed 16 Dec ---
 MEAL('m-d3din', D[3], '18:30', '19:45', 'Wednesday dinner', 'By the Big Wild Goose Pagoda, before the night walk:',
   MO('dpd', 'dinner-dapaidang', "Dinner — Chang'an Da Pai Dang 长安大牌档 (Joy City)", "Chang'an Da Pai Dang", 'Lively themed Shaanxi restaurant, kids love it. Mild dishes available.',
@@ -497,21 +486,21 @@ MEAL('m-d7din', D[7], '19:00', '20:30', 'Sunday dinner', 'After the big day out.
      ('easy', 'indoor', 'book'), ['img/g/food-roastgoose-2.jpg', 'img/g/food-charsiubao-1.jpg'], 'Confirm hours when booking', 'Not published; 大排档 prices, so likely ¥60–100', '高新区天府大道北段28号 茂业中心A座 1F',
      kids='Roast meats and congee', elderly='Simple, warm food', book='Book through 大众点评.' + CONFIRM + ' Evidence for this branch is thin.', watch='成都 丁海记 粤式大排档 高新', en='Dinghaiji Cantonese Chengdu', pp='¥60–100'))
 # --- Chengdu palace-banquet night (宫宴): a special dinner-show / banquet for the second Chengdu stay (Tze, 2 Dec) ---
-I('shuyanfu', D[7], 'Shu Yan Fu immersive palace banquet 蜀宴赋', 'Chengdu', 'Show', '18:30', '20:10',
+I('shuyanfu', D[2], 'Shu Yan Fu immersive palace banquet 蜀宴赋', 'Chengdu', 'Show', '18:30', '20:10',
   "Chengdu's answer to Xi'an's palace banquet, done here because Xi'an's evenings are already packed: a full Han/Tang costumed dinner-show at the south gate of Eastern Suburb Memory (东郊记忆). You dine at your table while song-and-dance numbers play out on a rising, revolving stage, course by course. ⚠ This is the one that 'might be a bit loud' — amplified music, lights and crowds for ~100 min, a lot for a 1.5-year-old and the grandparents; if you pick it, ask for a VIP table away from the stage. A Sichuan 'palace' set banquet; ask for the mild dishes. Evening seating 18:30.",
   ('indoor', 'book'), opt='d-cdbanquet:shuyanfu', pic=['img/g/datang-4.jpg', 'img/g/datang-3.jpg'],
   book='From ¥498 pp (VIP ¥598–698; hanfu costume + make-up packages ¥888+). A set banquet, so children very likely pay a seat — confirm by phone 028-85215550 (also on Ctrip / 大众点评). Book the Sun 20 Dec evening seating ahead; very popular.')
-I('jingong', D[7], 'Jingong Liyan palace dinner-show 锦宫礼宴 (Chunxi Road)', 'Chengdu', 'Show', '18:30', '20:00',
-  "The same idea as 蜀宴赋 - a costumed Han/Tang palace banquet with music and dance at your table - but in the city centre on the Chunxi Road side, a short ride from the St. Regis, and much cheaper. Six acts (古蜀祭礼, 岷江水礼 and more), about 1h30, with a Sichuan banquet and a tea course. Newer and smaller than 蜀宴赋, with few reviews so far.",
+I('jingong', D[2], 'Palace dinner-show: Jingong Liyan 锦宫礼宴 (Palace Splendor Banquet)', 'Chengdu', 'Show', '18:40', '21:00',
+  "BOOKED for Tue 15 Dec, dinner session B. An immersive palace banquet in seven scenes on Chunxi Road: costumed Han-style ritual music and dance around the tables, Sichuan dishes served course by course. 18:40-19:10 garden interaction with the costumed hosts, seating from 19:10, the banquet and show start 19:20. Our 10 seats are together in row 3. It is a few minutes from the JW, so after the pandas and a nap there is no rush. Lively and amplified: easy to step out with the baby if needed.",
   ('indoor', 'book'), opt='d-cdbanquet:jingong', pic=['img/g/datang-3.jpg'],
-  book='About ¥198 pp on Trip.com (3 people ¥499, 5 people ¥799). Sources give two addresses (署袜南街27号, the old Pacific cinema, or 东大街133号): confirm when booking, plus the evening start time and child pricing.')
-I('hongdingyan', D[7], 'Hong Ding Yan hotpot palace show 红鼎艳', 'Chengdu', 'Show', '18:30', '20:00',
+  book='Booked on Trip.com (3 Dec): 8 adults + 2 children, row 3 (雅三排) seats 1-10, dinner session B. Be at the door by 18:40. The exact address is in the Trip.com booking (Chunxi Road).')
+I('hongdingyan', D[2], 'Hong Ding Yan hotpot palace show 红鼎艳', 'Chengdu', 'Show', '18:30', '20:00',
   "A palace dinner-show built around hot pot: seven acts on a big LED stage under a recreated ancient Shu palace, with Sichuan-opera face-changing and audience moments, and hot pot served course by course. Very popular (about 17,000 Ctrip reviews). Kid-friendly touches: a children's seat with cartoon pastries and a low-sugar, non-spicy broth. Lively and loud, like 蜀宴赋. South Chengdu on Tianfu Avenue (天府大道北段1777号, by 心岛 metro), about 25-30 min from the St. Regis.",
   ('indoor', 'book', 'spicy'), opt='d-cdbanquet:hongdingyan', pic=['img/g/datang-4.jpg'],
   book='Dinner check-in about 17:50, show 18:20-18:30. Adults about ¥438-528, children 1.1-1.3 m about ¥393-398, a 1+1 parent-child ticket ¥926; costume and make-up ¥99 a head. Ask for the non-spicy broth for the kids and grandparents. Book on Trip.com / Ctrip; confirm prices.')
-I('banquet-none', D[7], 'No banquet — keep the casual Chengdu dinner', 'Chengdu', 'Rest', '', '',
+I('banquet-none', D[2], 'No banquet — keep the casual Chengdu dinner', 'Chengdu', 'Rest', '', '',
   "Skip the big banquet and keep the relaxed Sunday dinner instead (hot pot, claypot, Cantonese near the hotel). The palace banquet can still be a one-off on another Chengdu evening, or next time.", ('rest',), opt='d-cdbanquet:none', pic=REST)
-DEC('d-cdbanquet', D[7], '18:30', 'Chengdu palace-banquet night 宫宴', "A 'go to the palace for dinner' banquet — in Chengdu, not Xi'an, since Xi'an's evenings are already a rush. It would be this Sunday's dinner (best on a relaxed city or dinosaur-museum day); it can also move to Saturday 19 Dec. All three are the same type: a costumed palace dinner-show (Tze, 2 Dec: this type). 蜀宴赋 is the big original; 锦宫礼宴 is central and cheaper; 红鼎艳 adds hot pot. ⚠ = read before you pick.", [
+DEC('d-cdbanquet', D[2], '18:40', 'Chengdu palace-banquet night 宫宴', "A 'go to the palace for dinner' banquet — in Chengdu, not Xi'an, since Xi'an's evenings are already a rush. It would be this Sunday's dinner (best on a relaxed city or dinosaur-museum day); it can also move to Saturday 19 Dec. All three are the same type: a costumed palace dinner-show (Tze, 2 Dec: this type). 蜀宴赋 is the big original; 锦宫礼宴 is central and cheaper; 红鼎艳 adds hot pot. ⚠ = read before you pick.", [
   O('shuyanfu', '蜀宴赋 immersive palace banquet (the spectacle)', 'Chengdu', "Full Han/Tang costumed dinner-show on a revolving stage — Chengdu's version of Xi'an's palace banquet. From ¥498. ⚠ ~100 min, loud and bright: sit away from the stage. 18:30.", ('indoor', 'book'), ['img/g/datang-4.jpg', 'img/g/datang-3.jpg'], ['shuyanfu']),
   O('jingong', '锦宫礼宴 palace dinner-show (Chunxi Road, central)', 'Chengdu', "Same type as 蜀宴赋 - costumed Han/Tang banquet show, 6 acts, ~1h30 - in the city centre near the St. Regis. About ¥198. Newer, few reviews.", ('indoor', 'book'), ['img/g/datang-3.jpg'], ['jingong']),
   O('hongdingyan', '红鼎艳 hotpot palace show (south)', 'Chengdu', "Palace show with hot pot, 7 acts incl. face-changing, big LED stage. Very popular. Kids' broth and seats. ~¥438-528. Lively.", ('indoor', 'book', 'spicy'), ['img/g/datang-4.jpg'], ['hongdingyan']),
@@ -713,7 +702,7 @@ prep = [
  ['Sun 6 Dec', 'Leshan trains, there and back, for Sun 20 Dec, if Leshan wins the vote.'],
  ['By 6 Dec', "Book vans (airport cars both ways are booked): Wed 16 hotel → Chengdu East 08:45 and Xi'an North → hotel 14:45; the Terracotta day van Thu 17; Sat 19 hotel → Xi'an North 12:15 and Chengdu East → hotel 17:48; a spare van Wed evening for the grandparents and baby."],
  ['From 7 Dec', 'Book private rooms 包间 or big tables for the meal places the family picked (3–7 days ahead): 10 people including a baby; ask for a high chair and any minimum spend. Haidilao books in its app.'],
- ['From 7 Dec', 'Chengdu palace-banquet night (宫宴 vote): book the winner 3-7 days ahead for 10 - 蜀宴赋 the Sun 20 Dec 18:30 seating (028-85215550, Ctrip / Klook); 锦宫礼宴 on Trip.com (confirm the address); 红鼎艳 on Trip.com / Ctrip (dinner check-in ~17:50). Ask about child prices, a table away from the speakers and a high chair.'],
+ ['Done 3 Dec', 'Chengdu palace dinner-show booked: 锦宫礼宴 (Chunxi Road), Tue 15 Dec, dinner session B, be there 18:40, row 3 seats 1-10 for 8 adults + 2 children.'],
  ['Thu 10 Dec', 'Terracotta Army tickets for Thu 17 Dec (online only, 7 days ahead, passports).'],
  ['Sun 13 Dec', "Shaanxi History Museum tickets for Fri 18 Dec: released 17:00 China time on its WeChat, gone in seconds. Pre-enter every passport before (under-6s and over-65s need none). One person on the phone at KLIA. Sold out? 14 Dec 17:00 releases Sat 19 Dec. Plan B: Small Wild Goose Pagoda + Xi'an Museum (free)."],
  ['Tue 15 Dec', 'Book the Tang costume studio by the Big Wild Goose Pagoda for Fri 18 Dec 13:00: three stylists for hair and make-up, 10 people, robes, and a photographer for about 2 hours. Ask if the robes can stay on for dinner.'],
@@ -879,6 +868,13 @@ bookings['cars'] = {   # 飞猪 Fliggy 行程 screenshots from Tze, 28 Nov 19:47
 # ('seed:<B id>') or the itinerary item id. PUBLIC page: names, train/flight numbers, times, coach only.
 # Never prices, order / confirmation numbers, seat numbers or payment details.
 bookings['items'] = {
+ 'jingong': {'icon': '🏮', 'label': 'Dinner-show booked', 'color': 'show',
+   'title': 'Tue 15 Dec · 锦宫礼宴 Palace Splendor Banquet · dinner session B',
+   'route': 'Chunxi Road, Chengdu (exact address in the Trip.com booking)',
+   'lines': ['18:40-19:10 garden interaction · seating from 19:10 · banquet and show 19:20', 'Row 3 (雅三排), seats 1-10, all together',
+             '8 adults + 2 children (the baby on a lap)', 'Booked on Trip.com, 3 Dec'],
+   'names': [],
+   'note': 'Be at the door by 18:40 for the garden part'},
  'seed:g1': {'icon': '🚄', 'label': 'Train tickets booked', 'color': 'train',
    'title': "G3880 · Wed 16 Dec · First class, all in coach 1",
    'route': "成都东 Chengdu East 10:32 → 西安北 Xi'an North 14:21 (3h49)",
@@ -898,7 +894,7 @@ FLIGHTS = {   # Malaysia Airlines (booked 27 May 2026; no schedule change found,
 }
 if FLIGHTS: bookings['flights'] = FLIGHTS
 
-seed = {'bookings': bookings, 'booked': {'h-chengdu': 'jw', 'h-xian': 'wxian', 'h-chengdu2': 'stregis'}, 'trip': TRIP, 'elite': elite, 'days': days, 'items': items, 'blocks': blocks, 'decisions': decisions, 'hotels': hotels, 'prep': prep, 'family': family, 'phrases': phrases, 'credits': credits}
+seed = {'bookings': bookings, 'booked': {'h-chengdu': 'jw', 'h-xian': 'wxian', 'h-chengdu2': 'stregis', 'd-cdbanquet': 'jingong'}, 'trip': TRIP, 'elite': elite, 'days': days, 'items': items, 'blocks': blocks, 'decisions': decisions, 'hotels': hotels, 'prep': prep, 'family': family, 'phrases': phrases, 'credits': credits}
 json.dump(seed, open(os.path.join(HERE, 'seed.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 ids = {i['id'] for i in items}
 bad = [x for d in decisions for o in d['options'] for x in o['items'] if x not in ids]

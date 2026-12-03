@@ -585,7 +585,8 @@ function unlock(did){ const o=chosen(did); if (o) for (const id of (DEC[did].opt
 // ---------- trip-local time ----------
 function cnNow(){ const d=new Date(); return new Date(d.getTime()+d.getTimezoneOffset()*60000+(TRIP.utcOffset??8)*3600000); }
 function todayKey(){ const c=cnNow(); return `${c.getFullYear()}-${String(c.getMonth()+1).padStart(2,'0')}-${String(c.getDate()).padStart(2,'0')}`; }
-const active = (i) => i.status==='scheduled' && i.day && (!i.opt || chosen(i.opt.split(':')[0])===i.opt.split(':')[1]);
+const bookedOpt = (i) => !!(i.opt && BOOKED[i.opt.split(':')[0]]===i.opt.split(':')[1]);   // booked = shown for everyone, no Lock-in needed
+const active = (i) => (i.status==='scheduled' || bookedOpt(i)) && i.day && (!i.opt || chosen(i.opt.split(':')[0])===i.opt.split(':')[1]);
 const dayItems = (d) => Object.values(P.items).filter(i=>i.day===d && active(i)).sort((a,b)=> tk(a.time).localeCompare(tk(b.time)) || (a.order||0)-(b.order||0));
 function nextStop(){ const t=todayKey(); if (!DAYS.some(d=>d.d===t)) return null; const c=cnNow(); const hm=`${String(c.getHours()).padStart(2,'0')}:${String(c.getMinutes()).padStart(2,'0')}`; return dayItems(t).find(i=>!i.done && i.time && (i.end||i.time)>=hm) || null; }
 
@@ -769,11 +770,11 @@ function itemStop(i, isNext){
   const dec=i.opt?i.opt.split(':')[0]:'';
   return `<div class="stop ${i.done?'done':''} ${isNext?'next':''}" data-id="${esc(i.id)}" style="--cc:${catVar(i.category)}"><div class="dot" data-act="done" title="Tick when done"><svg><use href="#ico-check"/></svg></div><div class="card">
     <div class="flex"><div>
-      <div class="top"><span class="t">${esc(timeSpan(i)||'—')}</span><span class="chip cat" style="--cc:${catVar(i.category)}">${esc(i.category)}</span>${(i.tags||[]).includes('must-see')?'<span class="chip must">must-see</span>':''}${dec?`<span class="chip lock">voted in</span>`:''}${isNext?'<span class="chip next">up next</span>':''}${hs.length?`<span class="chip" style="color:#d0433a">❤ ${hs.length}</span>`:''}<span class="fam">${famIcons(i.fam)}</span></div>
+      <div class="top"><span class="t">${esc(timeSpan(i)||'—')}</span><span class="chip cat" style="--cc:${catVar(i.category)}">${esc(i.category)}</span>${(i.tags||[]).includes('must-see')?'<span class="chip must">must-see</span>':''}${dec?`<span class="chip lock">${BOOKED[dec]?'✅ booked':'voted in'}</span>`:''}${isNext?'<span class="chip next">up next</span>':''}${hs.length?`<span class="chip" style="color:#d0433a">❤ ${hs.length}</span>`:''}<span class="fam">${famIcons(i.fam)}</span></div>
       <div class="name" style="display:flex;gap:8px;align-items:flex-start"><span style="flex:1">${esc(i.name)}</span>${!['Travel','Rest'].includes(i.category)?`<button type="button" class="info-b" data-det="idea|${esc(i.id)}" aria-label="More about this place">i</button>`:''}</div>${i.info?`<div class="info">${esc(i.info)}</div>`:''}${notes?`<div class="sub" style="margin-top:3px">${notes}</div>`:''}
     </div>${imgTag(i.img,'thumb',i.name)}</div>
     ${car(i.gallery&&i.gallery.length?i.gallery:[i.img],'big',i.name)}
-    ${i.book?`<div class="bookbox">🎟 ${esc(i.book)}</div>`:''}${itemBooking(i.id)}
+    ${i.book?`<div class="bookbox">🎟 ${esc(i.book)}</div>`:''}${itemBooking(String(i.id).replace(/^p:/,''))}
     <div class="acts">
       ${mapBtn({q:i.mapq,en:i.mapen,label:i.name,city:(i.mapcity&&i.mapcity!=='Travel')?i.mapcity:(i.city==='Travel'?HOME:i.city),lat:i.lat,lng:i.lng})}
       <button class="heart" data-act="heart" aria-pressed="${mine?'true':'false'}">❤ ${hs.length||''}</button>
