@@ -119,7 +119,7 @@ I('kuanzhai', D[1], 'Kuanzhai Alley 宽窄巷子', 'Chengdu', 'Sight', '16:00', 
 # Day 2 — Tue 15 Dec
 I('panda', D[2], 'Giant Panda Base 成都大熊猫繁育研究基地', 'Chengdu', 'Sight', '08:00', '11:30',
   'Go at opening: pandas are most active in the cool morning. Use the ¥10 park shuttle bus between enclosures to save little and older legs. The nurseries with cubs are the highlight.',
-  ('stroller', 'cold', 'book'), ('must-see',), book="Tickets open 14 days ahead (from Tue 1 Dec) on Trip.com or the base's WeChat mini-program; passport for each person. Book the shuttle bus at the same time.")
+  ('stroller', 'cold', 'book'), ('must-see',), book="BOOKED on Trip.com (3 Dec): morning session, Tue 15 Dec, 8 adult + 1 student (child) tickets. Entry 08:00-12:00 only, one entry. No paper ticket: each person's original passport is scanned at the gate (under-6s are free, but bring their passports too). The park shuttle bus is bought on the day inside the base.")
 I('rest-d2', D[2], 'Back to the hotel — nap & rest', 'Chengdu', 'Rest', '13:30', '15:45',
   'Early start and a long walk: nap time for the baby and a rest for the elderly before the evening.', ('rest',), pic=REST)
 # Day 3 — Wed 16 Dec
@@ -696,7 +696,7 @@ prep = [
  ['Now', 'Passports valid 6+ months. Malaysians currently enter China visa-free for up to 30 days; re-check nearer the date.'],
  ['Now', 'Set up Alipay (and/or WeChat Pay) with a Malaysian card and get China eSIMs. Install 高德 Amap, Didi and Trip.com.'],
  ['Nov', "Whichever Xi'an show wins the vote, settle it now: 长恨歌 only announces a December season in November (assume no); 驼铃传奇 takes an annual maintenance break that fell on 2–20 Dec in 2024, so check its December dates; 复活的军团 is real-name with max 6 per order, so 10 people need two orders; 赳赳大秦 refuses under-5s and is real-name (passports)."],
- ['Tue 1 Dec', 'Panda Base tickets + shuttle bus for Tue 15 Dec (14 days ahead).'],
+ ['Done 3 Dec', 'Panda Base tickets booked: Tue 15 Dec morning session (entry 08:00-12:00), 8 adult + 1 student on Trip.com; passports at the gate, shuttle bus bought on the day.'],
  ['Wed 2 Dec', "Train tickets to Xi'an for Wed 16 Dec — booked: G3880 Chengdu East 10:32 → Xi'an North 14:21, all 10 on passport names."],
  ['Sat 5 Dec', "Train back Xi'an → Chengdu for Sat 19 Dec."],
  ['Sun 6 Dec', 'Leshan trains, there and back, for Sun 20 Dec, if Leshan wins the vote.'],
@@ -868,6 +868,14 @@ bookings['cars'] = {   # 飞猪 Fliggy 行程 screenshots from Tze, 28 Nov 19:47
 # ('seed:<B id>') or the itinerary item id. PUBLIC page: names, train/flight numbers, times, coach only.
 # Never prices, order / confirmation numbers, seat numbers or payment details.
 bookings['items'] = {
+ 'panda': {'icon': '🐼', 'label': 'Tickets booked', 'color': 'sight',
+   'title': 'Tue 15 Dec · Giant Panda Base · morning session',
+   'route': 'Chengdu Research Base of Giant Panda Breeding, Chenghua District (main gate)',
+   'lines': ['Entry 08:00–12:00 only (morning session), one entry', '8 adult + 1 student (child) tickets', 'Under-6s go free',
+             'Show your ORIGINAL passport at the "original ID" lane: no paper ticket', 'Park shuttle bus: buy on the day inside the base',
+             'Booked on Trip.com, 3 Dec'],
+   'names': [],
+   'note': 'Everyone brings their own passport, children included'},
  'jingong': {'icon': '🏮', 'label': 'Dinner-show booked', 'color': 'show',
    'title': 'Tue 15 Dec · 锦宫礼宴 Palace Splendor Banquet · dinner session B',
    'route': 'Chunxi Road, Chengdu (exact address in the Trip.com booking)',
