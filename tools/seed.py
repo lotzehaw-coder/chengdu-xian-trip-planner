@@ -694,8 +694,8 @@ B('h2in', D[3], 'hotel', 'Check in: {hotel}', '15:30', note='a real rest before 
 B('d4van', D[4], 'car', 'Private van for the Terracotta day', '07:45', tentative=True, note='about 1h each way from the W in Qujiang · keep the van all day')
 B('h2out', D[6], 'hotel', 'Check out of {hotel}', '12:00', note='pack before breakfast · vans leave 12:15 · Platinum/Titanium late check-out (to 16:00) lets bags and a nap wait in the room')
 B('x2', D[6], 'car', "Vans to Xi'an North", '12:15', key='xianN', note='about 40 min from the W in Qujiang · 10 people with a pram need 45–60 min for real-name gates and security; gates close 3 min before departure')
-B('g2', D[6], 'train', "D-train D1939 Xi'an North → Chengdu East", '14:06', key='xianN', tentative=True, **{'from': "Xi'an North 西安北", 'to': 'Chengdu East 成都东'},
-  note='D1939 14:06 → 17:48 (3h42) · there is no 14:00 train; next are G1975 14:33 and G1573 14:50 · tickets open Sat 5 Dec')
+B('g2', D[6], 'train', "D-train D1939 Xi'an North → Chengdu East", '14:06', key='xianN', **{'from': "Xi'an North 西安北", 'to': 'Chengdu East 成都东'},
+  note='D1939 14:06 → 17:48 (3h42) · booked 5 Dec, all on passport names · First class, coach 01, ticket gate 18B · under-6s ride free without a seat')
 B('h3in', D[6], 'hotel', 'Check in: {hotel}', '18:45', note='second Chengdu stay · collect any bags the JW held')
 B('h3out', D[8], 'hotel', 'Check out of {hotel}', '19:45', note='bags down by 19:45 for the 20:00 cars · ask for late check-out to keep the rooms till evening')
 B('tfu', D[8], 'car', '2 cars to Tianfu Airport', '20:00', key='tfu', note='2 × black Voyah Dreamer 岚图梦想家 7-seaters booked on 飞猪 Fliggy from the St. Regis, plates assigned · about 1h–1h15, so at T1 around 21:15 for the 01:15 flight')
@@ -710,7 +710,7 @@ prep = [
  ['Nov', "Whichever Xi'an show wins the vote, settle it now: 长恨歌 only announces a December season in November (assume no); 驼铃传奇 takes an annual maintenance break that fell on 2–20 Dec in 2024, so check its December dates; 复活的军团 is real-name with max 6 per order, so 10 people need two orders; 赳赳大秦 refuses under-5s and is real-name (passports)."],
  ['Done 3 Dec', 'Panda Base tickets booked: Tue 15 Dec morning session (entry 08:00-12:00), 8 adult + 1 student on Trip.com; passports at the gate, shuttle bus bought on the day.'],
  ['Wed 2 Dec', "Train tickets to Xi'an for Wed 16 Dec — booked: G3880 Chengdu East 10:32 → Xi'an North 14:21, all 10 on passport names."],
- ['Sat 5 Dec', "Train back Xi'an → Chengdu for Sat 19 Dec."],
+ ['Done 5 Dec', "Train back Xi'an → Chengdu booked: D1939 Xi'an North 14:06 → Chengdu East 17:48, Sat 19 Dec, all on passport names."],
  ['Sun 6 Dec', 'Leshan trains, there and back, for Sun 20 Dec, if Leshan wins the vote.'],
  ['By 6 Dec', "Book vans (airport cars both ways are booked): Wed 16 hotel → Chengdu East 08:45 and Xi'an North → hotel 14:45; the Terracotta day van Thu 17; Sat 19 hotel → Xi'an North 12:15 and Chengdu East → hotel 17:48; a spare van Wed evening for the grandparents and baby."],
  ['From 7 Dec', 'Book private rooms 包间 or big tables for the meal places the family picked (3–7 days ahead): 10 people including a baby; ask for a high chair and any minimum spend. Haidilao books in its app.'],
@@ -905,6 +905,15 @@ bookings['items'] = {
              '08A · KHAN HAW LO', '08C · KIEN HAW LO', '08D · YIJIE LO (child)', '08F · TZE HAW LO',
              '09D · MIOW CHONG CHIA'],
    'note': 'The baby rides free on a lap, no seat booked'},
+ 'seed:g2': {'icon': '🚄', 'label': 'Train tickets booked', 'color': 'train',
+   'title': "D1939 · Sat 19 Dec · First class, all in coach 1",
+   'route': "西安北 Xi'an North 14:06 → 成都东 Chengdu East 17:48 (3h42)",
+   'lines': ['Seats: coach 01, rows 8–10 (A/F window, C/D aisle)', 'Ticket gate 18B at Xi\'an North (check the board on the day)',
+             'Booked on 12306, 5 Dec · bring every passport: tickets are on passport names'],
+   'names': ['08A · TZE HAW LO', '08C · MIOW CHONG CHIA', '08D · KOO POOI LENG', '08F · WAI SHING LIM',
+             '09A · LO CHI…', '09C · KEE LENG LO', '09D · KHAN HAW LO', '09F · KIEN HAW LO',
+             '10C · YIJIE LO (child)', '10D · LO ZIQI (child)'],
+   'note': 'The baby (LIM JOVIE YUEXIN) rides free on a lap, no seat booked'},
 }
 FLIGHTS = {   # Malaysia Airlines (booked 27 May 2026; no schedule change found, checked 28 Nov)
  'segments': [
