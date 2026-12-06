@@ -676,8 +676,8 @@ blocks = []
 def B(id, day, type, title, time='', key=None, **kw):
     b = {'id': 'seed:' + id, 'day': day, 'type': type, 'title': title, 'time': time, 'sort': '', 'number': '', 'from': '', 'to': '', 'tentative': False, 'note': '', 'updatedAt': 0}
     b.update(kw); b['lat'], b['lng'] = at(key) if key else (None, None)
-    b['mapq'] = {'land': '成都天府国际机场', 'tfu': '成都天府国际机场', 'g1': '成都东站', 'cdvan': '成都东站', 'x1': '西安北站', 'g2': '西安北站', 'x2': '西安北站', 'd2van': '成都大熊猫繁育研究基地'}.get(id, '')
-    b['mapen'] = {'land': 'Chengdu Tianfu International Airport', 'tfu': 'Chengdu Tianfu International Airport', 'g1': 'Chengdu East Railway Station', 'cdvan': 'Chengdu East Railway Station', 'x1': "Xi'an North Railway Station", 'g2': "Xi'an North Railway Station", 'x2': "Xi'an North Railway Station", 'd2van': 'Chengdu Research Base of Giant Panda Breeding'}.get(id, '')
+    b['mapq'] = {'land': '成都天府国际机场', 'tfu': '成都天府国际机场', 'g1': '成都东站', 'cdvan': '成都东站', 'x1': '西安北站', 'g2': '西安北站', 'x2': '西安北站', 'cdvan2': '成都东站', 'd2van': '成都大熊猫繁育研究基地'}.get(id, '')
+    b['mapen'] = {'land': 'Chengdu Tianfu International Airport', 'tfu': 'Chengdu Tianfu International Airport', 'g1': 'Chengdu East Railway Station', 'cdvan': 'Chengdu East Railway Station', 'x1': "Xi'an North Railway Station", 'g2': "Xi'an North Railway Station", 'x2': "Xi'an North Railway Station", 'cdvan2': 'Chengdu East Railway Station', 'd2van': 'Chengdu Research Base of Giant Panda Breeding'}.get(id, '')
     if type == 'hotel': b['dec'] = 'h-xian' if id.startswith('h2') else ('h-chengdu2' if id.startswith('h3') else 'h-chengdu')
     blocks.append(b)
 B('mh526', D[0], 'flight', 'Fly to Chengdu Tianfu', '19:25', number='MH526', **{'from': 'KUL', 'to': 'TFU'}, note='KUL T1 19:25 → TFU T1 00:15 Mon 14 Dec')
@@ -692,10 +692,11 @@ B('g1', D[3], 'train', "G-train G3880 Chengdu East → Xi'an North", '10:32', ke
 B('x1', D[3], 'car', "Vans to the Xi'an hotel", '14:45', key='xianN', note='about 40 min to the W in Qujiang')
 B('h2in', D[3], 'hotel', 'Check in: {hotel}', '15:30', note='a real rest before the pagoda at 17:15')
 B('d4van', D[4], 'car', 'Private van for the Terracotta day', '07:45', tentative=True, note='about 1h each way from the W in Qujiang · keep the van all day')
-B('h2out', D[6], 'hotel', 'Check out of {hotel}', '12:00', note='pack before breakfast · vans leave 12:15 · Platinum/Titanium late check-out (to 16:00) lets bags and a nap wait in the room')
-B('x2', D[6], 'car', "Vans to Xi'an North", '12:15', key='xianN', note='about 40 min from the W in Qujiang · 10 people with a pram need 45–60 min for real-name gates and security; gates close 3 min before departure')
+B('h2out', D[6], 'hotel', 'Check out of {hotel}', '11:45', note='pack before breakfast · bags in the lobby by 11:45, the cars leave at 12:00')
+B('x2', D[6], 'car', "2 cars to Xi'an North", '12:00', key='xianN', note="2 × Voyah Dreamer 岚图梦想家 6-seaters booked on 飞猪 Fliggy from the W · about 40 min, so at the station ~12:40 for the 14:06 train · real-name gates and security take 45–60 min for a big group; gates close 3 min before departure")
 B('g2', D[6], 'train', "D-train D1939 Xi'an North → Chengdu East", '14:06', key='xianN', **{'from': "Xi'an North 西安北", 'to': 'Chengdu East 成都东'},
   note='D1939 14:06 → 17:48 (3h42) · booked 5 Dec, all on passport names · First class, coach 01, ticket gate 18B · under-6s ride free without a seat')
+B('cdvan2', D[6], 'car', '2 cars to the St. Regis', '18:00', key='cdeast', note='booked on 飞猪 Fliggy: a black Voyah Dreamer 岚图梦想家 and a white Roewe iMAX8, both 7-seaters · the train lands 17:48, so the drivers wait at Chengdu East · about 30 min to the hotel')
 B('h3in', D[6], 'hotel', 'Check in: {hotel}', '18:45', note='second Chengdu stay · collect any bags the JW held')
 B('h3out', D[8], 'hotel', 'Check out of {hotel}', '19:45', note='bags down by 19:45 for the 20:00 cars · ask for late check-out to keep the rooms till evening')
 B('tfu', D[8], 'car', '2 cars to Tianfu Airport', '20:00', key='tfu', note='2 × black Voyah Dreamer 岚图梦想家 7-seaters booked on 飞猪 Fliggy from the St. Regis, plates assigned · about 1h–1h15, so at T1 around 21:15 for the 01:15 flight')
@@ -712,7 +713,7 @@ prep = [
  ['Wed 2 Dec', "Train tickets to Xi'an for Wed 16 Dec — booked: G3880 Chengdu East 10:32 → Xi'an North 14:21, all 10 on passport names."],
  ['Done 5 Dec', "Train back Xi'an → Chengdu booked: D1939 Xi'an North 14:06 → Chengdu East 17:48, Sat 19 Dec, all on passport names."],
  ['Sun 6 Dec', 'Leshan trains, there and back, for Sun 20 Dec, if Leshan wins the vote.'],
- ['By 6 Dec', "Book vans (airport cars both ways are booked): Wed 16 hotel → Chengdu East 08:45 and Xi'an North → hotel 14:45; the Terracotta day van Thu 17; Sat 19 hotel → Xi'an North 12:15 and Chengdu East → hotel 17:48; a spare van Wed evening for the grandparents and baby."],
+ ['By 6 Dec', "Book vans (airport cars both ways are booked): Wed 16 hotel → Chengdu East 08:45 and Xi'an North → hotel 14:45; the Terracotta day van Thu 17; (Sat 19 both legs are booked: W → Xi'an North 12:00, Chengdu East → St. Regis 18:00); a spare van Wed evening for the grandparents and baby."],
  ['From 7 Dec', 'Book private rooms 包间 or big tables for the meal places the family picked (3–7 days ahead): 10 people including a baby; ask for a high chair and any minimum spend. Haidilao books in its app.'],
  ['Done 3 Dec', 'Chengdu palace dinner-show booked: 锦宫礼宴 (Chunxi Road), Tue 15 Dec, dinner session B, be there 18:40, row 3 seats 1-10 for 8 adults + 2 children.'],
  ['Thu 10 Dec', 'Terracotta Army tickets for Thu 17 Dec (online only, 7 days ahead, passports).'],
