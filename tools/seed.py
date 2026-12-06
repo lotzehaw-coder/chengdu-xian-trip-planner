@@ -536,7 +536,11 @@ MEAL('m-d8lunch', D[8], '12:45', '13:45', 'Monday lunch', 'Last lunch in Chengdu
      "Everyday Chengdu home-style Sichuan with private rooms, near Chunxi Road. Most dishes come in large or small portions, so 10 people can try a lot. Spicy by default: ask for 不辣 for the kids and elderly.",
      ('indoor', 'spicy', 'book'), ['img/g/sichuandishes-2.jpg', 'img/g/food-huiguorou-2.jpg'], '11:00–21:00', 'About ¥100 per person', '锦江区纯阳观街1-41号 1–2F',
      kids='High chairs; ask for 不辣', elderly='Wheelchair access', book='Book a private room for 10.', watch='成都 三缺一 春熙路店', pp='¥100'))
-MEAL('m-d8din', D[8], '18:00', '19:45', 'Farewell dinner', 'Last dinner, before the 20:00 airport cars from the St. Regis: finish by about 19:30. ✨ Rongle Garden (old centre) is the special one. The other two are in Huayang, 40+ min from the St. Regis, which no longer fits unless we eat earlier:',
+MEAL('m-d8din', D[8], '17:45', '19:30', 'Farewell dinner', 'BOOKED: Yan Ting 宴庭, the Chinese restaurant on the 2nd floor of our St. Regis, private room 白鹿 Bailu, 17:45. No travel before the 20:00 airport cars. The other places below were the earlier ideas:',
+  MO('yt', 'yanting-d8', 'Farewell dinner — Yan Ting 宴庭 (St. Regis, 2F) · BOOKED', 'Yan Ting, St. Regis (booked)', 'BOOKED: private room Bailu 白鹿, 17:45, in our own hotel. Sichuan and Cantonese, mild dishes asked for.',
+     "Our farewell dinner is booked in the St. Regis's own Chinese restaurant: Yan Ting 宴庭 on the 2nd floor, private room Bailu 白鹿 PDR, 17:45. Sichuan and Cantonese cooking; mostly mild dishes have been asked for, with a high chair for the baby. Smart casual. No travel at all: bags go down after dinner and the airport cars leave the hotel door at 20:00.",
+     ('indoor', 'easy', 'book'), [], '11:30–14:00, 17:30–22:00', 'Hotel restaurant', 'The St. Regis Chengdu, 2nd floor · 太升南路88号',
+     kids='High chair asked for; mild dishes', elderly='In our hotel, lift to 2F', book='Booked with the hotel (5 Dec): 白鹿 Bailu private room, 17:45. Restaurant line +86 28 6287 6666 ext 6657.', watch='成都 瑞吉酒店 宴庭', en='Yan Ting The St. Regis Chengdu', pp='', special=True, brand='瑞吉宴庭'),
   MO('rongle', 'dinner-farewell', 'Farewell dinner — Rongle Garden banquet 荣乐园', 'Rongle Garden banquet (mild Sichuan)', 'A proper Sichuan banquet in the mild old style. Pre-order the showpieces.',
      "A proper Sichuan banquet to finish, in the mild old Chengdu (荣派) style: pre-order 开水白菜 cabbage in clear broth and 樟茶鸭 tea-smoked duck, plus 咸烧白 steamed pork belly and 圆子汤 meatball soup. Keep it early; the airport cars leave the St. Regis at 20:00.",
      ('indoor', 'easy', 'book'), ['img/g/food-kaishui-2.jpg'], 'Confirm hours when booking', 'About ¥120 per person, more with the banquet dishes', '青羊区文殊院街27号, near Wenshu Monastery',
@@ -698,7 +702,7 @@ B('g2', D[6], 'train', "D-train D1939 Xi'an North → Chengdu East", '14:06', ke
   note='D1939 14:06 → 17:48 (3h42) · booked 5 Dec, all on passport names · First class, coach 01, ticket gate 18B · under-6s ride free without a seat')
 B('cdvan2', D[6], 'car', '2 cars to the St. Regis', '18:00', key='cdeast', note='booked on 飞猪 Fliggy: a black Voyah Dreamer 岚图梦想家 and a white Roewe iMAX8, both 7-seaters · the train lands 17:48, so the drivers wait at Chengdu East · about 30 min to the hotel')
 B('h3in', D[6], 'hotel', 'Check in: {hotel}', '18:45', note='second Chengdu stay · collect any bags the JW held')
-B('h3out', D[8], 'hotel', 'Check out of {hotel}', '19:45', note='bags down by 19:45 for the 20:00 cars · ask for late check-out to keep the rooms till evening')
+B('h3out', D[8], 'hotel', 'Check out of {hotel}', '16:00', note='ask at check-in for the Titanium/Platinum 16:00 late check-out (keeping rooms to 19:45 costs a full night) · bags stay with the bell desk · the dinner goes on the room bills and the front desk settles them after dinner, before the 20:00 cars')
 B('tfu', D[8], 'car', '2 cars to Tianfu Airport', '20:00', key='tfu', note='2 × black Voyah Dreamer 岚图梦想家 7-seaters booked on 飞猪 Fliggy from the St. Regis, plates assigned · about 1h–1h15, so at T1 around 21:15 for the 01:15 flight')
 B('mh527', D[8], 'flight', 'Fly home to Kuala Lumpur', '01:15', sort='25:15', number='MH527', **{'from': 'TFU', 'to': 'KUL'},
   note='TFU T1 01:15 Tue 22 Dec → KUL T1 06:20')
@@ -715,6 +719,7 @@ prep = [
  ['Sun 6 Dec', 'Leshan trains, there and back, for Sun 20 Dec, if Leshan wins the vote.'],
  ['By 6 Dec', "Book vans (airport cars both ways are booked): Wed 16 hotel → Chengdu East 08:45 and Xi'an North → hotel 14:45; the Terracotta day van Thu 17; (Sat 19 both legs are booked: W → Xi'an North 12:00, Chengdu East → St. Regis 18:00); a spare van Wed evening for the grandparents and baby."],
  ['From 7 Dec', 'Book private rooms 包间 or big tables for the meal places the family picked (3–7 days ahead): 10 people including a baby; ask for a high chair and any minimum spend. Haidilao books in its app.'],
+ ['Done 5 Dec', 'Farewell dinner booked: Yan Ting 宴庭 at the St. Regis (2F), Mon 21 Dec 17:45, private room 白鹿 Bailu, mild dishes and a high chair asked for.'],
  ['Done 3 Dec', 'Chengdu palace dinner-show booked: 锦宫礼宴 (Chunxi Road), Tue 15 Dec, dinner session B, be there 18:40, row 3 seats 1-10 for 8 adults + 2 children.'],
  ['Thu 10 Dec', 'Terracotta Army tickets for Thu 17 Dec (online only, 7 days ahead, passports).'],
  ['Sun 13 Dec', "Shaanxi History Museum tickets for Fri 18 Dec: released 17:00 China time on its WeChat, gone in seconds. Pre-enter every passport before (under-6s and over-65s need none). One person on the phone at KLIA. Sold out? 14 Dec 17:00 releases Sat 19 Dec. Plan B: Small Wild Goose Pagoda + Xi'an Museum (free)."],
@@ -924,7 +929,7 @@ FLIGHTS = {   # Malaysia Airlines (booked 27 May 2026; no schedule change found,
 }
 if FLIGHTS: bookings['flights'] = FLIGHTS
 
-seed = {'bookings': bookings, 'booked': {'h-chengdu': 'jw', 'h-xian': 'wxian', 'h-chengdu2': 'stregis', 'd-cdbanquet': 'jingong'}, 'trip': TRIP, 'elite': elite, 'days': days, 'items': items, 'blocks': blocks, 'decisions': decisions, 'hotels': hotels, 'prep': prep, 'family': family, 'phrases': phrases, 'credits': credits}
+seed = {'bookings': bookings, 'booked': {'h-chengdu': 'jw', 'h-xian': 'wxian', 'h-chengdu2': 'stregis', 'd-cdbanquet': 'jingong', 'm-d8din': 'yt'}, 'trip': TRIP, 'elite': elite, 'days': days, 'items': items, 'blocks': blocks, 'decisions': decisions, 'hotels': hotels, 'prep': prep, 'family': family, 'phrases': phrases, 'credits': credits}
 json.dump(seed, open(os.path.join(HERE, 'seed.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 ids = {i['id'] for i in items}
 bad = [x for d in decisions for o in d['options'] for x in o['items'] if x not in ids]
