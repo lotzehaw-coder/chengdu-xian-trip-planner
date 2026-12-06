@@ -82,7 +82,7 @@ TRIP = {
     'country': 'China', 'hotelLinkLabel': 'Marriott',
     'hotelsIntro': 'All Marriott Bonvoy. Ranked for this family: how likely a Titanium/Platinum member is to get a suite (from Flyert 飞客, SMZDM, Trip.com, TripAdvisor and FlyerTalk reports), how new the hotel is, and the location. Booked: JW Marriott Chengdu (13–16 Dec), W Xi\'an (16–19 Dec) and the St. Regis Chengdu (19–21 Dec).',
     'hotelsTip': "Rooms for 10: plan on 4–5 rooms, with connecting rooms for each family and a room near the lift for the grandparents. Hotels in China often limit rooms to 2 adults + 1 child, so confirm the cot, extra bed and kids' breakfast rules when you book.",
-    'about': 'Flights MH526 (Sun 13 Dec 19:25) and MH527 (Tue 22 Dec 01:15) are booked. Hotels are booked: JW Marriott Chengdu, W Xi\'an, then the St. Regis Chengdu. The airport cars both ways are booked. Trains and the other vans are not booked yet and are marked tentative. Map opens the place in 高德地图 Amap, Google Maps or Apple Maps. Votes are saved online under the name you type (no accounts); your notes and plan changes stay on this phone.',
+    'about': 'Flights MH526 (Sun 13 Dec 19:25) and MH527 (Tue 22 Dec 01:15) are booked. Hotels are booked: JW Marriott Chengdu, W Xi\'an, then the St. Regis Chengdu. Both trains and every car between the airport, stations and hotels are booked (飞猪 Fliggy). The Terracotta day is by DiDi, booked the night before. Map opens the place in 高德地图 Amap, Google Maps or Apple Maps. Votes are saved online under the name you type (no accounts); your notes and plan changes stay on this phone.',
 }
 
 # ---------- days ----------
@@ -690,12 +690,12 @@ B('land', D[0], 'car', 'Land at Tianfu, 2 cars to the JW', '00:15', sort='24:15'
 B('h1in', D[0], 'hotel', 'Check in: {hotel}', '02:00', sort='26:00', note="booked from Sun 13 Dec, so the rooms are held for a ~2am arrival (immigration + bags for 10 take time)")
 B('d2van', D[2], 'car', 'Van to the Panda Base', '07:30', key='panda', note='about 30 min from the centre · be there at opening')
 B('h1out', D[3], 'hotel', 'Check out of {hotel}', '08:30', note="the second Chengdu stay is the St. Regis: take the big bags to Xi'an, or ask the JW to hold them until 19 Dec")
-B('cdvan', D[3], 'car', 'Vans to Chengdu East station', '08:45', key='cdeast', note='30–35 min on a weekday morning · 10 people with a pram and bags need 45–60 min for real-name gates and security')
+B('cdvan', D[3], 'car', '2 cars to Chengdu East station', '08:45', key='cdeast', note='booked on 飞猪 Fliggy from the JW · 30–35 min on a weekday morning · 10 people with a pram and bags need 45–60 min for real-name gates and security')
 B('g1', D[3], 'train', "G-train G3880 Chengdu East → Xi'an North", '10:32', key='cdeast', **{'from': 'Chengdu East 成都东', 'to': "Xi'an North 西安北"},
   note='G3880 10:32 → 14:21 (3h49) · booked 2 Dec, all 10 on passport names · First class, gate A13 · under-6s ride free without a seat · trains after 11:25 land too late for a rest before the pagoda · no morning train goes to the nearer Xi\'an East, so Xi\'an North it is')
-B('x1', D[3], 'car', "Vans to the Xi'an hotel", '14:45', key='xianN', note='about 40 min to the W in Qujiang')
+B('x1', D[3], 'car', "2 cars to the W Xi'an", '14:45', key='xianN', note="booked on 飞猪 Fliggy from Xi'an North · the train lands 14:21, the drivers wait at the station · about 40 min to the W in Qujiang")
 B('h2in', D[3], 'hotel', 'Check in: {hotel}', '15:30', note='a real rest before the pagoda at 17:15')
-B('d4van', D[4], 'car', 'Private van for the Terracotta day', '07:45', tentative=True, note='about 1h each way from the W in Qujiang · keep the van all day')
+B('d4van', D[4], 'car', 'DiDi to the Terracotta Army', '07:45', note='2 DiDi cars, pre-booked (预约) the night before for 07:45 · about 1h from the W · DiDi again for each leg after: Terracotta → lunch → 千古情 → hotel')
 B('h2out', D[6], 'hotel', 'Check out of {hotel}', '11:45', note='pack before breakfast · bags in the lobby by 11:45, the cars leave at 12:00')
 B('x2', D[6], 'car', "2 cars to Xi'an North", '12:00', key='xianN', note="2 × Voyah Dreamer 岚图梦想家 6-seaters booked on 飞猪 Fliggy from the W · about 40 min, so at the station ~12:40 for the 14:06 train · real-name gates and security take 45–60 min for a big group; gates close 3 min before departure")
 B('g2', D[6], 'train', "D-train D1939 Xi'an North → Chengdu East", '14:06', key='xianN', **{'from': "Xi'an North 西安北", 'to': 'Chengdu East 成都东'},
@@ -717,7 +717,8 @@ prep = [
  ['Wed 2 Dec', "Train tickets to Xi'an for Wed 16 Dec — booked: G3880 Chengdu East 10:32 → Xi'an North 14:21, all 10 on passport names."],
  ['Done 5 Dec', "Train back Xi'an → Chengdu booked: D1939 Xi'an North 14:06 → Chengdu East 17:48, Sat 19 Dec, all on passport names."],
  ['Sun 6 Dec', 'Leshan trains, there and back, for Sun 20 Dec, if Leshan wins the vote.'],
- ['By 6 Dec', "Book vans (airport cars both ways are booked): Wed 16 hotel → Chengdu East 08:45 and Xi'an North → hotel 14:45; the Terracotta day van Thu 17; (Sat 19 both legs are booked: W → Xi'an North 12:00, Chengdu East → St. Regis 18:00); a spare van Wed evening for the grandparents and baby."],
+ ['Done 6 Dec', "All station and airport cars booked on 飞猪 Fliggy: Wed 16 JW → Chengdu East and Xi'an North → W; Sat 19 W → Xi'an North 12:00 and Chengdu East → St. Regis 18:00; airport cars both ways."],
+ ['Wed 16 Dec', 'Night before the Terracotta day: pre-book (预约) 2 DiDi cars from the W for 07:45 Thu 17.'],
  ['From 7 Dec', 'Book private rooms 包间 or big tables for the meal places the family picked (3–7 days ahead): 10 people including a baby; ask for a high chair and any minimum spend. Haidilao books in its app.'],
  ['Done 5 Dec', 'Farewell dinner booked: Yan Ting 宴庭 at the St. Regis (2F), Mon 21 Dec 17:45, private room 白鹿 Bailu, mild dishes and a high chair asked for.'],
  ['Done 3 Dec', 'Chengdu palace dinner-show booked: 锦宫礼宴 (Chunxi Road), Tue 15 Dec, dinner session B, be there 18:40, row 3 seats 1-10 for 8 adults + 2 children.'],
