@@ -688,7 +688,7 @@ B('mh526', D[0], 'flight', 'Fly to Chengdu Tianfu', '19:25', number='MH526', **{
 B('land', D[0], 'car', 'Land at Tianfu, 2 cars to the JW', '00:15', sort='24:15', key='tfu',
   note='+1 day · 2 × black Voyah Dreamer 岚图梦想家 7-seaters booked on 飞猪 Fliggy, plates assigned · about 1h to the hotel')
 B('h1in', D[0], 'hotel', 'Check in: {hotel}', '02:00', sort='26:00', note="booked from Sun 13 Dec, so the rooms are held for a ~2am arrival (immigration + bags for 10 take time)")
-B('d2van', D[2], 'car', 'Van to the Panda Base', '07:30', key='panda', note='about 30 min from the centre · be there at opening')
+B('d2van', D[2], 'car', 'DiDi to the Panda Base', '07:30', key='panda', note='2 DiDi cars, booked on the morning from the JW · about 30 min · be there at the 08:00 opening')
 B('h1out', D[3], 'hotel', 'Check out of {hotel}', '08:30', note="the second Chengdu stay is the St. Regis: take the big bags to Xi'an, or ask the JW to hold them until 19 Dec")
 B('cdvan', D[3], 'car', '2 cars to Chengdu East station', '08:45', key='cdeast', note='booked on 飞猪 Fliggy from the JW · 30–35 min on a weekday morning · 10 people with a pram and bags need 45–60 min for real-name gates and security')
 B('g1', D[3], 'train', "G-train G3880 Chengdu East → Xi'an North", '10:32', key='cdeast', **{'from': 'Chengdu East 成都东', 'to': "Xi'an North 西安北"},
