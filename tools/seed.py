@@ -82,7 +82,7 @@ TRIP = {
     'country': 'China', 'hotelLinkLabel': 'Marriott',
     'hotelsIntro': 'All Marriott Bonvoy. Ranked for this family: how likely a Titanium/Platinum member is to get a suite (from Flyert 飞客, SMZDM, Trip.com, TripAdvisor and FlyerTalk reports), how new the hotel is, and the location. Booked: JW Marriott Chengdu (13–16 Dec), W Xi\'an (16–19 Dec) and the St. Regis Chengdu (19–21 Dec).',
     'hotelsTip': "Rooms for 10: plan on 4–5 rooms, with connecting rooms for each family and a room near the lift for the grandparents. Hotels in China often limit rooms to 2 adults + 1 child, so confirm the cot, extra bed and kids' breakfast rules when you book.",
-    'about': 'Flights MH526 (Sun 13 Dec 19:25) and MH527 (Tue 22 Dec 01:15) are booked. Hotels are booked: JW Marriott Chengdu, W Xi\'an, then the St. Regis Chengdu. Both trains and every car between the airport, stations and hotels are booked (飞猪 Fliggy). Thursday (Terracotta Army, lunch, 千古情 show) has a private van with driver booked for the whole day. Map opens the place in 高德地图 Amap, Google Maps or Apple Maps. Votes are saved online under the name you type (no accounts); your notes and plan changes stay on this phone.',
+    'about': 'Flights MH526 (Sun 13 Dec 19:25) and MH527 (Tue 22 Dec 01:15) are booked. Hotels are booked: JW Marriott Chengdu, W Xi\'an, then the St. Regis Chengdu. Both trains and every car between the airport, stations and hotels are booked (飞猪 Fliggy). Thursday (Terracotta Army, lunch, 千古情 show) has a private van with driver booked for the whole day, and so does the Sunday Xiling Snow Mountain trip. Map opens the place in 高德地图 Amap, Google Maps or Apple Maps. Votes are saved online under the name you type (no accounts); your notes and plan changes stay on this phone.',
 }
 
 # ---------- days ----------
@@ -265,7 +265,7 @@ I('naturalhistory', D[7], 'Chengdu Natural History Museum (dinosaurs) 成都自�
   'A huge hall of dinosaur skeletons found in Sichuan, plus minerals and animals. Indoor and warm, made for the kids.', ('stroller', 'indoor', 'book'), opt='d-d7:dino', book='Reserve on its WeChat a few days ahead; closed Mondays.')
 I('tea-d7', D[7], "Afternoon tea & rest", 'Chengdu', 'Rest', '14:00', '17:00', "Back to the hotel, or a second round of tea in People's Park.", ('rest',), opt='d-d7:dino', pic='peoplespark', key='peoplespark')
 I('xiling-van', D[7], 'Van to Xiling Snow Mountain 西岭雪山', 'Chengdu', 'Travel', '07:00', '09:30',
-  'About 2–2.5 hours west to Dayi County by private van, longer if it snows or the Sunday traffic is heavy. Book a driver who carries snow chains; the mountain road often has snow and ice in winter.', ('book',), opt='d-d7:xiling', pic=[])
+  'BOOKED: an 18-seat Toyota Coaster with driver for the day, from the St. Regis to Xiling and back (pickup time to confirm with the driver, plan on 07:00). About 2–2.5 hours west to Dayi County, longer if it snows or the Sunday traffic is heavy. Ask the driver to carry snow chains; the mountain road often has snow and ice in winter.', ('book',), opt='d-d7:xiling', pic=[])
 I('xiling', D[7], 'Snow day at Xiling Snow Mountain 西岭雪山', 'Chengdu', 'Sight', '09:30', '14:15',
   "Chengdu's own snow mountain. The van stops at the visitor centre; everyone, baby and grandparents included, rides the 鸳鸯池 cable car and a shuttle bus up to the snow area at 映雪广场 (about 2,200–2,400 m), so expect to be on the snow around 10:30. Snow play, sledging, beginner ski lessons and lunch at the resort. A second cable car climbs to 日月坪 (about 3,250 m): thin, freezing air, for fit adults only. Leave the snow by about 14:15 to be back at the gate by 15:00. ⚠ The snow season may not have opened yet on 20 Dec: decide in mid-December.",
   ('cold', 'book'), opt='d-d7:xiling', book="Opening varies year to year: skiing started 18 Dec in 2024, but the 2025 snow season only launched 26 Dec. Check the 西岭雪山 WeChat snow report in mid-December; if it is not open, switch Sunday to Dujiangyan or the city day. Tickets on Trip.com or the 西岭雪山 WeChat; bring passports.")
@@ -716,7 +716,7 @@ prep = [
  ['Done 3 Dec', 'Panda Base tickets booked: Tue 15 Dec morning session (entry 08:00-12:00), 8 adult + 1 student on Trip.com; passports at the gate, shuttle bus bought on the day.'],
  ['Wed 2 Dec', "Train tickets to Xi'an for Wed 16 Dec — booked: G3880 Chengdu East 10:32 → Xi'an North 14:21, all 10 on passport names."],
  ['Done 5 Dec', "Train back Xi'an → Chengdu booked: D1939 Xi'an North 14:06 → Chengdu East 17:48, Sat 19 Dec, all on passport names."],
- ['Sun 6 Dec', 'Leshan trains, there and back, for Sun 20 Dec, if Leshan wins the vote.'],
+ ['Done 6 Dec', 'Sun 20 Dec: Xiling Snow Mountain day trip, 18-seat Toyota Coaster with driver booked (Chengdu → Xiling → Chengdu). Confirm the pickup time and snow chains with the driver.'],
  ['Done 6 Dec', "All station and airport cars booked on 飞猪 Fliggy: Wed 16 JW → Chengdu East and Xi'an North → W; Sat 19 W → Xi'an North 12:00 and Chengdu East → St. Regis 18:00; airport cars both ways."],
  ['Done 6 Dec', "Thu 17 private van booked on 飞猪 Fliggy: 09:00 from the W → Terracotta Army → lunch by the 千古情 gate → show → Bell Tower or the W about 17:30. On Wed 16, get the driver's phone and plate from the shop chat."],
  ['From 7 Dec', 'Book private rooms 包间 or big tables for the meal places the family picked (3–7 days ahead): 10 people including a baby; ask for a high chair and any minimum spend. Haidilao books in its app.'],
@@ -727,7 +727,7 @@ prep = [
  ['Tue 15 Dec', 'Book the Tang costume studio by the Big Wild Goose Pagoda for Fri 18 Dec 13:00: three stylists for hair and make-up, 10 people, robes, and a photographer for about 2 hours. Ask if the robes can stay on for dinner.'],
  ['Pack', "Chengdu is about 5–12°C and damp; Xi'an about −3–8°C and dry. Thermals, gloves and beanies for everyone; a pram cover and baby carrier; tissues (many toilets have none); the grandparents' medicines in hand luggage."],
  ['Rain/snow', "Xi'an: Wednesday, stay in 曲江大悦城 mall; the Terracotta pits are roofed; Friday, swap the City Wall for Xi'an Museum / Small Wild Goose Pagoda."],
- ['Mid-Dec', 'If Xiling Snow Mountain wins Sunday: check on the 西岭雪山 WeChat that the snow season has opened for Sun 20 Dec (it opened 18 Dec in 2024, but last winter the slopes only opened on 6 Jan 2026, so 20 Dec is a gamble); if not, switch to Dujiangyan or the city day. If it is open, book a van whose driver carries snow chains (07:00 pickup). Snow boots and waterproof gloves for everyone, or rent them there.'],
+ ['Mid-Dec', 'Xiling Snow Mountain on Sun 20 Dec: check on the 西岭雪山 WeChat that the snow season has opened (it opened 18 Dec in 2024, but last winter the slopes only opened on 6 Jan 2026, so 20 Dec is a gamble). If it is not open, ask the van shop to switch the day to Dujiangyan. If it is open, buy entry + cable-car tickets (passports). Snow boots and waterproof gloves for everyone, or rent them there.'],
 ]
 family = [['stroller', '👶', 'Stroller-friendly'], ['easy', '🧓', 'Easy walking'], ['stairs', '🪜', 'Lots of stairs'], ['cold', '🧣', 'Outdoors, dress warm'],
           ['indoor', '🏠', 'Indoor & warm'], ['book', '🎟', 'Book ahead'], ['spicy', '🌶', 'Spicy: ask for 微辣 / 不辣'], ['rest', '😴', 'Downtime']]
@@ -930,7 +930,7 @@ FLIGHTS = {   # Malaysia Airlines (booked 27 May 2026; no schedule change found,
 }
 if FLIGHTS: bookings['flights'] = FLIGHTS
 
-seed = {'bookings': bookings, 'booked': {'h-chengdu': 'jw', 'h-xian': 'wxian', 'h-chengdu2': 'stregis', 'd-cdbanquet': 'jingong', 'm-d8din': 'yt'}, 'trip': TRIP, 'elite': elite, 'days': days, 'items': items, 'blocks': blocks, 'decisions': decisions, 'hotels': hotels, 'prep': prep, 'family': family, 'phrases': phrases, 'credits': credits}
+seed = {'bookings': bookings, 'booked': {'h-chengdu': 'jw', 'h-xian': 'wxian', 'h-chengdu2': 'stregis', 'd-cdbanquet': 'jingong', 'm-d8din': 'yt', 'd-d7': 'xiling'}, 'trip': TRIP, 'elite': elite, 'days': days, 'items': items, 'blocks': blocks, 'decisions': decisions, 'hotels': hotels, 'prep': prep, 'family': family, 'phrases': phrases, 'credits': credits}
 json.dump(seed, open(os.path.join(HERE, 'seed.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 ids = {i['id'] for i in items}
 bad = [x for d in decisions for o in d['options'] for x in o['items'] if x not in ids]
