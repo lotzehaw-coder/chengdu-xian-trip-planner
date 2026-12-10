@@ -18,6 +18,10 @@ def render():
     for k, v in fill.items(): head = head.replace('{{' + k + '}}', _html.escape(v, quote=True))
     left = re.findall(r'\{\{\w+\}\}', head)
     assert not left, f'unfilled placeholders: {left}'
+    zp = os.path.join(here, 'zh.json')
+    zh = open(zp, encoding='utf-8').read() if os.path.exists(zp) else '{}'
+    assert script.count('__ZH__') == 1
+    script = script.replace('__ZH__', zh.replace('</script', r'<\/script'))
     return head + '<script>' + script.replace('__SEED__', seed.replace('</script', r'<\/script'))
 
 def js_ok(html):
