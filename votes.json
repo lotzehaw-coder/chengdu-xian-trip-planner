@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:42+08:00",
+ "updated": "2026-12-16T18:12+08:00",
  "count": 7,
  "ballots": {
   "Chia Wei": {
@@ -98,7 +98,8 @@
     "h-chengdu2": "w",
     "d-d2pm": "taikoo",
     "d-d1eve": "opera",
-    "d-xashow": "qgq"
+    "d-xashow": "qgq",
+    "m-d3din": "dpd"
    },
    "hearts": [
     "p:drumtower-in",
@@ -106,7 +107,7 @@
     "p:tianfu-idea",
     "p:biangbiang"
    ],
-   "t": 1796866267854
+   "t": 1797415932275
   },
   "Shing": {
    "picks": {
