@@ -92,7 +92,7 @@ DAYS = [
  ('2026-12-15', 'Chengdu', 'Pandas in the morning'),
  ('2026-12-16', "Xi'an",   'Train north · pagoda by night'),
  ('2026-12-17', "Xi'an",   'Terracotta Army'),
- ('2026-12-18', "Xi'an",   'Museum · Tang costume photoshoot'),
+ ('2026-12-18', "Xi'an",   'MixC 万象城 · Great Tang night walk'),
  ('2026-12-19', 'Chengdu', 'City Wall & Bell Tower · train back'),
  ('2026-12-20', 'Chengdu', "Family's pick: day trip or city"),
  ('2026-12-21', 'Chengdu', 'Last day · fly home after midnight'),
@@ -863,6 +863,41 @@ for it in items:
 DETAILS.update(MEAL_DET)
 for it in items:
     if it['id'] in DETAILS: it['details'] = DETAILS[it['id']]
+
+# ---------- Fri 18 Dec re-plan (Tze, 18 Dec 08:30, on the trip) ----------
+# "going to 万象城; not going to the museum, maybe the other museum that has open tickets (optional);
+#  at night 大唐不夜城; add 赳赳大秦 as an optional last item (last show 7+)".
+# Shaanxi History Museum + photoshoot dropped; Friday lunch + evening votes retired.
+MAPQ.update({'mixc-xa': '西安万象城', 'datang-fri': '大唐不夜城', 'daqin-fri': '赳赳大秦', 'rest-fri': '西安W酒店'})
+MAPEN.update({'mixc-xa': "MixC Xi'an", 'datang-fri': 'Great Tang All Day Mall', 'daqin-fri': "Jiujiu Daqin Theatre Xi'an", 'rest-fri': "W Xi'an"})
+_RETIRE = ('d-d5eve', 'm-d5lunch')
+decisions[:] = [d for d in decisions if d['id'] not in _RETIRE]
+for it in items:
+    if it['opt'].split(':')[0] in _RETIRE or it['id'] in ('p:shaanximuseum', 'p:hanfu'):
+        it.update(day='', suggestedDay='', status='wishlist', opt='')
+    if it['id'] == 'p:smallgoose':
+        it.update(day=D[5], suggestedDay=D[5], status='scheduled', time='10:00', end='11:45',
+                  name="(Optional) Small Wild Goose Pagoda & Xi'an Museum 小雁塔 · 西安博物院")
+        it['info'] = ("OPTIONAL, in place of the Shaanxi History Museum. Free city museum (Tang and Han treasures, three floors, warm) in the same quiet garden as the slender Tang pagoda. "
+                      "Flat, pram-friendly, about 15 min by DiDi from the W. Open 09:00–17:30, last entry 16:30, closed Tuesdays. Skip it for a slow morning if everyone is tired.")
+        it['book'] = 'Free, real-name: reserve on the 西安博物院 WeChat account (same day is usually open), then show your passport at the gate. Pagoda climb is extra and limited.'
+I('mixc-xa', D[5], 'MixC Xi\'an 西安万象城 — lunch & shopping', "Xi'an", 'Food', '12:00', '16:30',
+  "Xi'an's newest big mall: warm, indoor, lifts everywhere, baby rooms. Lunch inside (plenty of mild food courts and family chains), then shopping and a rest. "
+  "长安南路2899号 at 雁展路, on top of the Metro Line 2 / 8 interchange, by the Shaanxi TV Tower — about 15 min by DiDi from the W, and 10 min from the Great Tang All Day Mall. "
+  "Mall hours about 10:00–22:00 (check the 西安万象城 WeChat).", ('stroller', 'easy', 'indoor'), pic=['img/g/datang-1.jpg'])
+I('rest-fri', D[5], 'Back to the W for a rest (optional)', "Xi'an", 'Rest', '16:30', '17:15', 'Drop the shopping bags, warm up, nap for the baby.', ('rest',), pic=REST)
+I('datang-fri', D[5], 'Great Tang All Day Mall night walk 大唐不夜城 + dinner', "Xi'an", 'Night', '17:30', '19:40',
+  "Arrive for the lanterns coming on (sunset about 17:40). Dinner early on the boulevard, e.g. 西安饭庄 大唐不夜城 (Shaanxi classics, nothing spicy needed, book a private room), "
+  "then the light sculptures and street performers, ending at the Big Wild Goose Pagoda North Square (fountain about 20:30–21:00 on weekdays — confirm). Flat and car-free; very cold after dark. "
+  "Those not going to the show stay on till about 21:00. Meet DiDi at 曲江大悦城 south side.", ('stroller', 'easy', 'cold'), ('must-see',), pic=['img/g/datang-4.jpg', 'img/g/datang-3.jpg'])
+I('daqin-fri', D[5], '(Optional) Majestic Qin 赳赳大秦 — last show 19:45', "Xi'an", 'Show', '19:45', '21:05',
+  "OPTIONAL, for whoever wants it, instead of the second half of the night walk. 80 min, no interval, moving seats + projection. "
+  "Leave the Great Tang All Day Mall by DiDi at 18:45 (about 40–50 min to Fengdong, 沣东大道 × 天台路); back to the W about 21:50. "
+  "⚠ Under-5s are refused (the baby and little ones stay with the night-walk group); advised against for 75+, high blood pressure, heart disease, pregnancy. "
+  "Everyone else carries on at the Great Tang All Day Mall.", ('indoor', 'book'), pic=[],
+  book='Same-day tickets on 大麦 / 猫眼 / the 赳赳大秦 WeChat (real-name: passports). From ¥338; children 5+ pay full price. Confirm the 19:45 show is running today before buying.')
+for it in items:
+    if it['id'] == 'p:daqin-fri' and 'p:daqin' in DETAILS: it['details'] = DETAILS['p:daqin']
 
 # ---------- bookings (Tze, 28 Nov 2026) ----------
 # PUBLIC page: names and flight numbers only. No prices, confirmation / booking numbers, seats or payment details
