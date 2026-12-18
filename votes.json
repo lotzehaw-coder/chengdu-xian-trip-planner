@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:12+08:00",
+ "updated": "2026-12-18T08:42+08:00",
  "count": 7,
  "ballots": {
   "Chia Wei": {
@@ -7,7 +7,6 @@
     "d-d1eve": "tower",
     "d-d2pm": "taikoo",
     "d-d4pm": "huaqing",
-    "d-d5eve": "gongyan",
     "d-d7": "leshan",
     "d-d8am": "shop",
     "h-chengdu": "jw",
@@ -26,7 +25,6 @@
     "d-d1eve": "opera",
     "d-d2pm": "taikoo",
     "d-d4pm": "huaqing",
-    "d-d5eve": "gongyan",
     "d-d8am": "shop",
     "m-d1lunch": "mapo",
     "m-d1din": "sh",
@@ -34,7 +32,6 @@
     "m-d3din": "dpd",
     "m-d4lunch": "hg",
     "m-d4din": "dfc",
-    "m-d5lunch": "zxz",
     "m-d6din": "xlk",
     "m-d7lunch": "gsx",
     "m-d7din": "hqy",
@@ -58,7 +55,6 @@
     "h-xian": "ritzxa",
     "d-d2pm": "taikoo",
     "d-d7": "xiling",
-    "d-d5eve": "gongyan",
     "d-d4pm": "huaqing",
     "m-d8lunch": "lus",
     "d-xashow": "qgq",
@@ -73,7 +69,6 @@
     "d-d1eve": "opera",
     "d-d2pm": "taikoo",
     "d-d4pm": "rest",
-    "d-d5eve": "tang",
     "d-d7": "leshan",
     "d-d8am": "shop",
     "h-chengdu": "w",
@@ -89,7 +84,6 @@
   },
   "Mc": {
    "picks": {
-    "d-d5eve": "tang",
     "d-d4pm": "huaqing",
     "d-d7": "leshan",
     "d-d8am": "shop",
@@ -117,7 +111,6 @@
     "m-d3din": "dpd",
     "m-d4lunch": "lty",
     "m-d4din": "dfc",
-    "m-d5lunch": "zxz",
     "m-d6din": "xlk",
     "m-d7lunch": "gsx",
     "m-d7din": "hqy",
@@ -132,7 +125,6 @@
   "Tze": {
    "picks": {
     "d-d2pm": "taikoo",
-    "d-d5eve": "gongyan",
     "d-d8am": "shop",
     "d-d1eve": "tower",
     "m-d1lunch": "mapo",
